@@ -1,0 +1,8 @@
+{
+  "run_id": "usgs_sample_2",
+  "source": "sample file (hand upload)",
+  "event_count": 6,
+  "distinct_event_ids": 4,
+  "max_updated_ms": 1794679763040,
+  "query": {}
+}

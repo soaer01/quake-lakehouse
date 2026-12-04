@@ -1,0 +1,4 @@
+requests>=2.31
+boto3>=1.34            # only needed when QUAKE_S3_BUCKET is set
+databricks-sdk>=0.30   # only needed when QUAKE_DATABRICKS_VOLUME is set
+pytest>=8              # optional; the tests also run with: python -m unittest discover -s tests

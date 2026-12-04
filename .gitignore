@@ -1,0 +1,19 @@
+data/
+.env
+*.pem
+*.key
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Secrets and personal notes: never commit
+aws-credentials.txt
+*accessKeys*.csv
+*.csv.bak
+NOTES_*.md
+
+# Build output (python scripts/build_dbx_zip.py)
+dist/
+
+# Superseded screenshots of the first dashboard
+images/old/
