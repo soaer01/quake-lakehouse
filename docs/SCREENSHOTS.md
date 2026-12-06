@@ -5,7 +5,7 @@ The images the README and the project post use, what each one proves, and how to
 ## How to take them
 
 - **Browser:** Chrome or Edge, window maximised, zoom **67 %** for dashboard pages and **90 %** for everything else.
-- **Theme:** light mode for all images. Optionally add one dark-mode dashboard image.
+- **Theme:** light mode for all images, except the dark-mode dashboard set (C7, C8).
 - **Capture:** Win + Shift + S, then crop.
 - **Crop out:**
   - the address bar, which contains the workspace URL;
@@ -40,18 +40,18 @@ The images the README and the project post use, what each one proves, and how to
 
 ## C. Dashboard (proves the result is usable)
 
-Use the published v3 dashboard ("View published"), filters at their defaults.
+Use the published v4 dashboard (Tectonic theme), filters at their defaults. These were taken as full-page captures at 1920 px wide, once in light and once in dark mode, then cleaned: the workspace bar (search box, account menu) is cropped off the top, the floating Genie button that a full-page capture repeats down the page is removed, and the empty canvas below the last widget is trimmed. The unedited captures stay in `images/old/` (not committed: their file names contain the workspace URL).
 
-| # | File | Page | Crop to |
+| # | File | Page | What it shows |
 |---|---|---|---|
-| C1 | `dashboard_1_overview.png` | 1 · Overview | header with filters, the four KPI cards (with ▲/▼ changes), map with the magnitude and PAGER bars |
-| C2 | `dashboard_2_when.png` | 2 · When | KPI cards and the daily stacked area with time of day |
-| C3 | `dashboard_3_where.png` | 3 · Where | depth map and most active regions |
-| C4 | `dashboard_4_strength_depth.png` | 4 · Strength & depth | KPI cards, Gutenberg–Richter curve and magnitude distribution |
-| C5 | `dashboard_5_events.png` | 5 · Event explorer | KPI cards and the top of the notable-earthquakes table |
-| C6 | `dashboard_6_pipeline.png` | 6 · Pipeline & data quality | "Checks passing 14 / 14", freshness (green), latest-run table and checks per run |
-| C7 | `dashboard_1_overview_dark.png` (optional) | 1 · Overview in dark mode | same crop as C1 |
-| C8 | `dashboard_filtered.png` | 3 · Where with Magnitude class = *4 Strong* and *5 Major* selected | the map and region chart narrowed down. Shows interactivity |
+| C1 | `dashboard_1_overview.png` | 1 · Overview | header band with filters, the four KPI tiles (with ▲/▼ changes), map with the magnitude and PAGER bars, daily earthquakes, latest notable earthquakes |
+| C2 | `dashboard_2_when.png` | 2 · When | daily activity and time of day |
+| C3 | `dashboard_3_where.png` | 3 · Where | depth map, most active regions, regions table |
+| C4 | `dashboard_4_strength_depth.png` | 4 · Strength & depth | magnitude distribution and Gutenberg–Richter curve |
+| C5 | `dashboard_5_events.png` | 5 · Event explorer | the notable-earthquakes table |
+| C6 | `dashboard_6_pipeline.png` | 6 · Pipeline & data quality | "Checks passing 14 / 14", freshness, latest-run table, checks per run, rows per layer |
+| C7 | `dashboard_<page>_dark.png` | every page above in dark mode | same crop as the light version |
+| C8 | `dashboard_filtered.png`, `dashboard_filtered_dark.png` | 1 · Overview with Magnitude class = *4 Strong* and *5 Major* selected | every widget narrowed to 26 earthquakes. Shows interactivity |
 
 ## D. Genie (proves natural-language access)
 
