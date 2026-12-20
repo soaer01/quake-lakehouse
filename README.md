@@ -1,5 +1,7 @@
 # Quake Lakehouse
 
+![A seismograph trace of the daily USGS feed](docs/banner.svg)
+
 An incremental lakehouse pipeline for the USGS global earthquake catalogue. One daily Databricks job extracts what changed from the USGS API, lands the raw files in a Unity Catalog volume, and turns them into Bronze, Silver and Gold Delta tables guarded by data-quality checks that fail the job when the data is wrong.
 
 **Stack:** Python 3.12+ · PySpark and Spark SQL · Delta Lake (`MERGE`) · Auto Loader · Unity Catalog volumes · Databricks Free Edition (serverless) · AWS S3 and IAM · GitHub Actions
